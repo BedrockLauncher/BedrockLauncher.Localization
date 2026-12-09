@@ -201,6 +201,7 @@
     <v:String x:Key="AboutPage_Title">ABOUT MINECRAFT: BEDROCK EDITION LAUNCHER</v:String>
     <v:String x:Key="AboutPage_DevelopmentTeam_Text">TEAM</v:String>
     <v:String x:Key="AboutPage_Developer_Text">Developer</v:String>
+    <v:String x:Key="AboutPage_LeadDevAdmin_Text">Lead Dev/Admin</v:String>
     <v:String x:Key="AboutPage_DevelopedBy_Text">DEVELOPED BY</v:String>
     <v:String x:Key="AboutPage_OriginallyDevelopedBy_Text">FORKED FROM THE WORK OF</v:String>
     <v:String x:Key="AboutPage_OriginallyDevelopedByDescription_Text">Forked from the work of</v:String>
@@ -367,6 +368,7 @@
     <v:String x:Key="ThemeEntries_Original">Original</v:String>
     <v:String x:Key="ThemeEntries_Custom">Custom</v:String>
 
+    <v:String x:Key="ThemeEntries_DeepFreeze">Deep Freeze</v:String>
     <v:String x:Key="ThemeEntries_WildernessBound">Wilderness Bound</v:String>
     <v:String x:Key="ThemeEntries_ChaosCubed">Chaos Cubed</v:String>
     <v:String x:Key="ThemeEntries_TinyTakeover">Tiny Takeover</v:String>
